@@ -10,5 +10,8 @@
 5. [Getting Started With D3](./Getting-Started-With-D3)
 6. [Technical Details](./Technical-Details)
 
+# Deliverables
+7. [Concept]('./Concept')
+
 # Notes
-7. [Adventure Log](./Adventure-Log)
+8. [Adventure Log](./Adventure-Log)
