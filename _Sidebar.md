@@ -11,7 +11,7 @@
 6. [Technical Details](./Technical-Details)
 
 # Deliverables
-7. [Concept]('./Concept')
+7. [Concept](./Concept)
 
 # Notes
 8. [Adventure Log](./Adventure-Log)
