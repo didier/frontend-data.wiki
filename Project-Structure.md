@@ -4,16 +4,17 @@ In this project, I'll be aiming towards a clean and organised project setup. As 
 ```sh
 .
 ├── public/
-│   └── data/
-│       └── ...data files
+│   └── ...assets
 └── src/
     ├── components/
     │   ├── atoms/ # Single-element (mostly) 'dumb' components
     │   │   ├── Button.svelte
     │   │   └── ...
     │   ├── molecules/ # Multiple atoms working in relation to each other
+    │   │   ├── BarChart.svelte
     │   │   └── ...
     │   └── organisms/ # A combination of molecules and atoms to form a bigger whole (sections, forms, etc.)
+    │   │   ├── Header.svelte
     │       └── ...
     └── modules/ # Moduled JS files that can be reused across multiple components and scripts
         ├── utils.js
